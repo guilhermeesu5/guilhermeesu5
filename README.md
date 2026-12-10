@@ -123,15 +123,6 @@ Estudo duas frentes que se completam: **desenvolvimento de software** e **ciênc
 
 ---
 
-## <img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%2358a6ff" width="22" align="top"> Estatísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=guilhermeesu5&show_icons=true&theme=transparent&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermeesu5&layout=compact&theme=transparent&hide_border=true&locale=pt-br" alt="Linguagens mais usadas">
-</p>
-
----
-
 <p align="center">
   <img src="https://api.iconify.design/lucide/message-circle.svg?color=%2358a6ff" width="16" align="top"> Quer conversar sobre dados, desenvolvimento ou uma vaga de estágio? <a href="https://www.linkedin.com/in/guilherme-ara%C3%BAjo-2b0a9b430">Me chama no LinkedIn</a>.
 </p>
